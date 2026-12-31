@@ -1,0 +1,9 @@
+v0.2, verified 2026-12-31 on Linux x86_64 (no Android device or emulator, no access to Google/Maven repos)
+
+PASS  42 JUnit 4.13.2 tests (TextCleaner, Dictation, HistoryStore, RecordingSession), Kotlin 2.0.21
+PASS  All app sources compile with Kotlin 2.0.21 -Werror against the Android 35 API
+PASS  Real speech recording through Vosk 0.3.45 (desktop) + the model + RecordingSession + Dictation
+PASS  APK built with aapt2/dx/apksigner: signature, alignment, permissions, dex references checked
+
+NOT RUN  Gradle / AGP build (./gradlew), GitHub Actions workflow, Android lint
+NOT RUN  Anything on Android: install, IME, microphone, permissions, UI, model unpacking
